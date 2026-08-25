@@ -1,0 +1,70 @@
+{
+  "priority_levels": {
+    "1": "Rajdhani/Express (Highest)",
+    "2": "Passenger/Mail",
+    "3": "Suburban/Local",
+    "4": "Freight (Lowest)"
+  },
+  "trains": [
+    {
+      "train_id": "T101",
+      "name": "Rajdhani Express",
+      "type": "EXPRESS",
+      "priority": 1,
+      "max_speed_kmph": 130,
+      "length_m": 500,
+      "route": ["STN_A", "STN_B", "STN_C", "STN_D", "STN_E"],
+      "scheduled_departure": "10:00:00",
+      "scheduled_stops_sec": { "STN_B": 60, "STN_C": 120, "STN_D": 60 },
+      "initial_delay_min": 8
+    },
+    {
+      "train_id": "T205",
+      "name": "Passenger 205",
+      "type": "PASSENGER",
+      "priority": 2,
+      "max_speed_kmph": 90,
+      "length_m": 400,
+      "route": ["STN_A", "STN_B", "STN_C"],
+      "scheduled_departure": "10:05:00",
+      "scheduled_stops_sec": { "STN_B": 180 },
+      "initial_delay_min": 0
+    },
+    {
+      "train_id": "T330",
+      "name": "Freight 330",
+      "type": "FREIGHT",
+      "priority": 4,
+      "max_speed_kmph": 60,
+      "length_m": 900,
+      "route": ["STN_A", "STN_B", "STN_C", "STN_D"],
+      "scheduled_departure": "10:10:00",
+      "scheduled_stops_sec": {},
+      "initial_delay_min": 0
+    },
+    {
+      "train_id": "T412",
+      "name": "Suburban 412",
+      "type": "SUBURBAN",
+      "priority": 3,
+      "max_speed_kmph": 80,
+      "length_m": 250,
+      "route": ["STN_B", "STN_C", "STN_D"],
+      "scheduled_departure": "10:12:00",
+      "scheduled_stops_sec": { "STN_C": 60 },
+      "initial_delay_min": 2
+    },
+    {
+      "train_id": "T509",
+      "name": "Mail Express",
+      "type": "PASSENGER",
+      "priority": 2,
+      "max_speed_kmph": 100,
+      "length_m": 450,
+      "route": ["STN_C", "STN_D", "STN_E"],
+      "scheduled_departure": "10:20:00",
+      "scheduled_stops_sec": { "STN_D": 90 },
+      "initial_delay_min": 0
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "stations": [
+    { "id": "STN_A", "name": "Station A", "km": 0.0, "platforms": 3 },
+    { "id": "STN_B", "name": "Station B", "km": 45.0, "platforms": 2 },
+    { "id": "STN_C", "name": "Station C", "km": 92.0, "platforms": 4 },
+    { "id": "STN_D", "name": "Station D", "km": 130.0, "platforms": 2 },
+    { "id": "STN_E", "name": "Station E", "km": 168.0, "platforms": 3 }
+  ],
+  "sections": [
+    {
+      "id": "SEC_1",
+      "from": "STN_A",
+      "to": "STN_B",
+      "length_km": 45.0,
+      "tracks": 1,
+      "max_speed_kmph": 110,
+      "min_headway_sec": 180,
+      "type": "single_line"
+    },
+    {
+      "id": "SEC_2",
+      "from": "STN_B",
+      "to": "STN_C",
+      "length_km": 47.0,
+      "tracks": 2,
+      "max_speed_kmph": 130,
+      "min_headway_sec": 120,
+      "type": "double_line"
+    },
+    {
+      "id": "SEC_3",
+      "from": "STN_C",
+      "to": "STN_D",
+      "length_km": 38.0,
+      "tracks": 1,
+      "max_speed_kmph": 100,
+      "min_headway_sec": 200,
+      "type": "single_line"
+    },
+    {
+      "id": "SEC_4",
+      "from": "STN_D",
+      "to": "STN_E",
+      "length_km": 38.0,
+      "tracks": 2,
+      "max_speed_kmph": 120,
+      "min_headway_sec": 150,
+      "type": "double_line"
+    }
+  ]
+}
